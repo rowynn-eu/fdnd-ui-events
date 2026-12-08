@@ -112,19 +112,5 @@ theLink.addEventListener("animationend", () => {theLink.classList.remove("rotate
 const flowLink = d.querySelector('a[href="#flow"]');
 
 flowLink.addEventListener("mousedown", () => {flowLink.classList.add("flip-down")});
-flowLink.addEventListener("animationend", () => {flowLink.classList.remove("flip-down")});
-
-
-flowLink.addEventListener("mouseup", () => flowLink.classList.remove("flip-down"))
-// flowLink.addEventListener("animationend", () => {flowLink.classList.remove("flip-up")});
-
-
-// function flipCheck() {
-
-// if (flowLink.classList.contains("flip-up")) {
-//   flowLink.classList.remove("flip-up")
-// }
-
-// else {
-//   flowLink.classList.add("flip-up")
-// }};
+flowLink.addEventListener("mouseup", () => flowLink.classList.remove("flip-down"));
+flowLink.addEventListener("mouseleave", () => flowLink.classList.remove("flip-down"))
