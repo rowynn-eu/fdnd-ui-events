@@ -33,7 +33,9 @@ designLink.addEventListener("animationend", jumpHandler);
 // Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
 // scaleLink.classList.toggle...
 
-/* SCALE */
+/* *********** */
+/* MARK: SCALE */
+/* *********** */
 
 // query
 const frontendLink = d.querySelector('a[href="#frontend"]');
@@ -45,6 +47,10 @@ function scaleHandler() {
   frontendLink.classList.toggle("scale");
 }
 
+/* *************** */
+/* MARK: TRANSLATE */
+/* *************** */
+
 const ampersandLink = d.querySelector('a[href="#and"]');
 
 ampersandLink.addEventListener("click", translateHandler);
@@ -52,4 +58,17 @@ ampersandLink.addEventListener("animationend", translateHandler);
 
 function translateHandler() {
   ampersandLink.classList.toggle("translate");
+}
+
+/* *********** */
+/* MARK: SHAKE */
+/* *********** */
+
+const developmentLink = d.querySelector('a[href"#development]');
+
+developmentLink.addEventListener("dblclick", shakeHandler);
+developmentLink.addEventListener("animationend", shakeHandler);
+
+function shakeHandler() {
+  developmentLink.classList.toggle("shake");
 }
