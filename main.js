@@ -36,3 +36,12 @@ designLink.addEventListener("animationend", jumpHandler);
 /* SCALE */
 
 // query
+const frontendLink = d.querySelector('a[href="#frontend"]');
+
+frontendLink.addEventListener("click", scaleHandler);
+frontendLink.addEventListener("animationend", scaleHandler);
+
+function scaleHandler() {
+  frontendLink.classList.toggle("scale");
+  console.log("added class");
+}
