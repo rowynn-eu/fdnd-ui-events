@@ -2,36 +2,30 @@
    Als je op het 2e linkje klikt (Design), springt deze omhoog */
 
 // Stap 1: selecteer het Design linkje, en sla deze op in een variabele
+
+// Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
+// In dit geval wordt de jumpHandler functie aangeroepen, zodra je op het linkje klikt
+
+// Deze jumpHandler functie staat klaar voor als we 'm aanroepen; deze wordt dus
+// _niet_ meteen bij het laden van de pagina aangeroepen
+
+  // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
+
+// Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
+// Dit is trouwens geen UIEvent, maar een AnimationEvent
+
+// **************************************************************
 const d = document;
 
 const designLink = d.querySelector('a[href="#design"]');
 
-// Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
-// In dit geval wordt de jumpHandler functie aangeroepen, zodra je op het linkje klikt
 designLink.addEventListener("click", jumpHandler);
 
-// Deze jumpHandler functie staat klaar voor als we 'm aanroepen; deze wordt dus
-// _niet_ meteen bij het laden van de pagina aangeroepen
 function jumpHandler() {
-  // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
   designLink.classList.toggle("jump");
 }
 
-// Extraatje, waardoor de class weer weggehaald wordt zodra de animatie afgelopen is
-// Dit is trouwens geen UIEvent, maar een AnimationEvent
 designLink.addEventListener("animationend", jumpHandler);
-// **************************************************************
-// Ga zelf verder met de overige elementen, aan de hand van de instructies
-// Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
-
-// Stap 1: querySelector
-// let scaleLink = document.querySelector...
-
-// Stap 2: addEventListener
-// scaleLink.addEventListener...
-
-// Stap 3: (Callback functie met) classList (.toggle(), .add(), etc.)
-// scaleLink.classList.toggle...
 
 /* *********** */
 /* MARK: SCALE */
@@ -114,3 +108,57 @@ const flowLink = d.querySelector('a[href="#flow"]');
 flowLink.addEventListener("mousedown", () => {flowLink.classList.add("flip-down")});
 flowLink.addEventListener("mouseup", () => flowLink.classList.remove("flip-down"));
 flowLink.addEventListener("mouseleave", () => flowLink.classList.remove("flip-down"))
+
+
+/* ********* */
+/* MARK: HEX */
+/* ********* */
+
+const userLink = d.querySelector('a[href="#user"]');
+const userContent = d.querySelector('#userContent')
+d.addEventListener("keyup", keyCheck)
+
+
+function keyCheck(event) {
+  const key = event.key
+  const colors = {
+    // i'm trying to map each letter to a color
+    // remaining ones are plucked from: https://en.wikipedia.org/wiki/List_of_colors_(alphabetical)
+  a: "aqua",
+  b: "blue",
+  c: "coral",
+  d: "darkSlateGray",
+  e: "#50C878", // emerald
+  f: "forestGreen",
+  g: "gold",
+  h: "hotPink",
+  i: "indigo",
+  j: "#343434", // jet
+  k: "khaki",
+  l: "lavender",
+  m: "maroon",
+  n: "navy",
+  o: "orange",
+  p: "peru",
+  q: "#51484F", // quartz
+  r: "red",
+  s: "silver",
+  t: "tan",
+  u: "#FFDDCA", // unbleached silk
+  v: "violet",
+  w: "wheat",
+  x: "#F1B42F", // xanthous
+  y: "yellow",
+  z: "#91E0B7" // zeal
+};
+
+console.log (event.key)
+
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/in
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Property_accessors
+// bracket notation lets me searc up the list of objects i made
+
+if (key in colors) {userLink.style = "background-color:"+ colors[key]};
+userContent.textContent = event.key.toUpperCase();
+
+}
