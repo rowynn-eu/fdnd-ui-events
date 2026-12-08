@@ -101,9 +101,5 @@ fixLink.addEventListener("mouseleave", function() {fixLink.classList.remove("swa
 
 const theLink = d.querySelector('a[href="#the"]');
 
-theLink.addEventListener("mouseout", rotateHandler);
-theLink.addEventListener("animationend", rotateHandler);
-
-function rotateHandler() {
-  theLink.classList.toggle("rotate")
-}
+theLink.addEventListener("mouseout", () => {theLink.classList.add("rotate")});
+theLink.addEventListener("animationend", () => {theLink.classList.remove("rotate")});
