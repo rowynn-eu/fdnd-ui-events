@@ -72,3 +72,16 @@ developmentLink.addEventListener("animationend", shakeHandler);
 function shakeHandler() {
   developmentLink.classList.toggle("shake");
 }
+
+/* ************** */
+/* MARK: GRADIENT */
+/* ************** */
+
+const sprint5Link = d.querySelector('a[href="#sprint-5"]');
+
+sprint5Link.addEventListener("focus", gradientHandler);
+sprint5Link.addEventListener("focusout", gradientHandler);
+
+function gradientHandler() {
+  sprint5Link.classList.toggle("gradient");
+}
