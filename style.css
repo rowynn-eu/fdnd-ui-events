@@ -124,6 +124,7 @@ section:nth-of-type(1) {
     }
 
     li:nth-of-type(8) a {
+      perspective: 10em;
       background-color: #f9b260;
       &::before {
         content:"click and hold on me!"
@@ -255,7 +256,7 @@ li a.gradient {
   /* thank you sanne! */
   background-image:
     conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0),
-    linear-gradient(45deg in oklch longer hue, #e35f5f, #e35f5f, #e35f5f);
+    linear-gradient(45deg in hsl longer hue, #e35f5f, #e35f5f, #e35f5f);
 
   background-size:
     100% 100%,
@@ -319,10 +320,41 @@ li a.rotate {
 
 
 
-.flip-up {
+li a.flip-down {
+  animation-name: flip-down;
+  animation-timing-function: ease-out;
+  animation-duration: 0.8s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes flip-down {
+
+  0% {
+    rotate: 0turn;
+  }
+
+  50%, 100%{
+      rotate: -50 5 0 -1turn;
+  }
 
 }
 
-.flip-down {
+/* li a.flip-up {
+  animation-name: flip-up;
+  animation-timing-function: ease-in-out;
+  animation-duration: 1;
+  animation-iteration-count: 1;
+  animation-delay: 3s;
+} */
 
-}
+/* @keyframes flip-up {
+
+  0% {
+    rotate: -1 1 0 0turn;
+  }
+
+  50%, 100%{
+      rotate: -1 1 0 1turn;
+  }
+
+} */
