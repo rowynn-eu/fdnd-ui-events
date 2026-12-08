@@ -92,5 +92,5 @@ function gradientHandler() {
 
 const fixLink = d.querySelector('li a[href="#fix"]');
 
-fixLink.addEventListener("mouseover", function() {fixLink.classList.toggle("swap"); fixLink.textContent = "AA!"} )
-fixLink.addEventListener("mouseleave", function() {fixLink.classList.toggle("swap"); fixLink.textContent = "Fix"})
+fixLink.addEventListener("mouseover", function() {fixLink.classList.add("swap"); fixLink.textContent = "AA!"} )
+fixLink.addEventListener("mouseleave", function() {fixLink.classList.remove("swap"); fixLink.textContent = "Fix"})
