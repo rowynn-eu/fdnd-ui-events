@@ -43,5 +43,4 @@ frontendLink.addEventListener("animationend", scaleHandler);
 
 function scaleHandler() {
   frontendLink.classList.toggle("scale");
-  console.log("added class");
 }
