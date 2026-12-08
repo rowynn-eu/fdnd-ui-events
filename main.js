@@ -64,7 +64,7 @@ function translateHandler() {
 /* MARK: SHAKE */
 /* *********** */
 
-const developmentLink = d.querySelector('a[href"#development]');
+const developmentLink = d.querySelector('a[href="#development"]');
 
 developmentLink.addEventListener("dblclick", shakeHandler);
 developmentLink.addEventListener("animationend", shakeHandler);

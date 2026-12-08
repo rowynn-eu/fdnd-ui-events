@@ -60,6 +60,14 @@ section:nth-of-type(1) {
       color: var(--hover-secondary);
       border-color: var(--hover-secondary);
     }
+
+    span {
+      font-size: 1rem;
+      position: absolute;
+      color: var(--primary);
+      top: -1.25em;
+      left: -0.25em;
+    }
   }
 
   ul {
@@ -143,17 +151,17 @@ a[href="#design"] {
 /* *************** */
 
 .translate {
-  z-index: 1;
+  z-index: 10;
   animation-name: translate;
   animation-timing-function: ease-in;
-  animation-duration: 1s;
+  animation-duration: 0.5s;
   animation-iteration-count: 1;
 }
 
 @keyframes translate {
   0%,
   100% {
-    translate: 0dvw;
+    translate: 0%;
   }
   33% {
     translate: 35%;
@@ -163,3 +171,26 @@ a[href="#design"] {
 /* *********** */
 /* MARK: SHAKE */
 /* *********** */
+
+.shake {
+  z-index: 10;
+  animation-name: shake;
+  animation-timing-function: ease-in;
+  animation-duration: 0.35s;
+  animation-iteration-count: 2;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    translate: 0;
+  }
+
+  33% {
+    translate: 10%;
+  }
+
+  66% {
+    translate: -10%;
+  }
+}
