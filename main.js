@@ -44,3 +44,12 @@ frontendLink.addEventListener("animationend", scaleHandler);
 function scaleHandler() {
   frontendLink.classList.toggle("scale");
 }
+
+const ampersandLink = d.querySelector('a[href="#and"]');
+
+ampersandLink.addEventListener("click", translateHandler);
+ampersandLink.addEventListener("animationend", translateHandler);
+
+function translateHandler() {
+  ampersandLink.classList.toggle("translate");
+}
