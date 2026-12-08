@@ -61,33 +61,59 @@ section:nth-of-type(1) {
       border-color: var(--hover-secondary);
     }
 
-    span {
+
+  }
+
+  ul {
+
+    li a::before {
+      font: inherit;
       font-size: 1rem;
       position: absolute;
       color: var(--primary);
       top: -1.25em;
       left: -0.25em;
-    }
-  }
 
-  ul {
+    }
+
     li:nth-of-type(1) a {
       background-color: #f9b1c2;
+
+      &::before {
+        content:"click me!"
+      }
     }
 
     li:nth-of-type(2) a {
       background-color: #83f8cf;
+      &::before {
+        content:"click me!"
+      }
     }
 
     li:nth-of-type(3) a {
       background-color: #f5bf9f;
+      &::before {
+        content:"click me!"
+      }
     }
 
     li:nth-of-type(4) a {
       background-color: #d58604;
+      &::before {
+        content:"double click me!"
+      }
     }
+    
     li:nth-of-type(5) a {
       background-color: #e35f5f;
+      &::before {
+        content:"tab or focus on me!"
+      }
+    }
+
+    li:nth-of-type(6) a::before {
+      content: "hover on me?";
     }
   }
 }
@@ -234,4 +260,13 @@ li a.gradient {
   100% {
     background-position: 33% 66%;
   }
+}
+
+
+/* ********** */
+/* MARK: SWAP */
+/* ********** */
+
+li a.swap {
+  background-color: #beab89 ;
 }

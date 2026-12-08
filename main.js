@@ -85,3 +85,12 @@ sprint5Link.addEventListener("focusout", gradientHandler);
 function gradientHandler() {
   sprint5Link.classList.toggle("gradient");
 }
+
+/* ********** */
+/* MARK: SWAP */
+/* ********** */
+
+const fixLink = d.querySelector('li a[href="#fix"]');
+
+fixLink.addEventListener("mouseover", function() {fixLink.classList.toggle("swap"); fixLink.textContent = "AA!"} )
+fixLink.addEventListener("mouseleave", function() {fixLink.classList.toggle("swap"); fixLink.textContent = "Fix"})
