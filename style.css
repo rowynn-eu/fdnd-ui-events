@@ -115,6 +115,10 @@ section:nth-of-type(1) {
     li:nth-of-type(6) a::before {
       content: "hover on me?";
     }
+
+    li:nth-of-type(7) a {
+      background-color: #c7a5e2;
+    }
   }
 }
 
@@ -269,4 +273,28 @@ li a.gradient {
 
 li a.swap {
   background-color: blue ;
+}
+
+
+
+/* ************ */
+/* MARK: ROTATE */
+/* ************ */
+
+.rotate {
+  z-index: 10;
+  animation-name: rotate;
+  animation-timing-function: cubic-bezier(.5, .75, .75, 1.25);
+  animation-duration: 0.8s;
+  animation-iteration-count: 1;
+}
+
+@keyframes rotate {
+  0% {
+    rotate: 0turn;
+  }
+
+  50%, 100% {
+    rotate:1turn;
+  }
 }
