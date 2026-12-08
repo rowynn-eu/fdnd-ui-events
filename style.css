@@ -128,6 +128,7 @@ a[href="#design"] {
 
 .jump {
   animation-name: jump;
+  /* thank you sanne! */
   animation-timing-function: cubic-bezier(0.28, 0.84, 0.42, 1);
   animation-duration: 1.2s;
   animation-iteration-count: 1;
@@ -209,3 +210,28 @@ a[href="#design"] {
 /* ************** */
 /* MARK: GRADIENT */
 /* ************** */
+
+li a.gradient {
+  /* thank you sanne! */
+  background-image:
+    conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0),
+    linear-gradient(45deg in oklch longer hue, #e35f5f, #e35f5f, #e35f5f);
+
+  background-size:
+    100% 100%,
+    400% 400%;
+  animation-name: gradient;
+  animation-timing-function: linear;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  /* animation-direction: reverse; */
+}
+
+@keyframes gradient {
+  0% {
+    background-position: right top;
+  }
+  100% {
+    background-position: 33% 66%;
+  }
+}
