@@ -4,21 +4,27 @@
 }
 body {
   --primary: #fff;
-  --secondary: #050840;
-  --highlight-primary: #7ce7c9;
-  --highlight-secondary: #9d7beb;
+  --secondary: #2a0f3a;
+  --tertiary: #888;
+  --highlight-primary: #050840;
+  --highlight-secondary: #8ff3a2;
+  --hover: var(--highlight-secondary);
+  --hover-secondary: #fff;
   --radius: 0.5rem;
-  --pill: 2rem;
+  --pill: 0 1rem 0 1rem;
   --line: 0.1rem;
 
   margin: 2rem;
   padding: 0;
-  font-family: 'Open Sans', sans-serif;
+  font-family: "Open Sans", sans-serif;
   font-size: 1rem;
   background: var(--secondary);
 }
-h1, h2, p, a {
-  color: var(--primary)
+h1,
+h2,
+p,
+a {
+  color: var(--primary);
 }
 li {
   font-size: 2em;
@@ -27,29 +33,77 @@ li {
     display: inline-block;
     margin: 0.2em;
     padding: 0.4em 0.8em;
-    background: var(--secondary);
+    background: var(--tertiary);
     color: var(--highlight-primary);
     border: var(--line) solid var(--highlight-primary);
     border-radius: var(--pill);
+    corner-shape: bevel;
     font-weight: normal;
     text-decoration: none;
-    &:hover, &:focus {
-      color: var(--primary);
-      border-color: var(--primary);
+    &:hover,
+    &:focus {
+      color: var(--hover);
+      border-color: var(--hover);
     }
   }
 }
 
-
 /* UI Event Classes */
 
-/* Jump animation on the Design link */
+section:nth-of-type(1) {
+  a {
+    color: var(--secondary);
+    border-color: var(--secondary);
+    &:hover {
+      color: var(--hover-secondary);
+      border-color: var(--hover-secondary);
+    }
+  }
+
+  ul {
+    li:nth-of-type(1) a {
+      background: #f9b1c2;
+    }
+
+    li:nth-of-type(2) a {
+      background: #83f8cf;
+    }
+  }
+}
+
 a[href="#design"] {
   position: relative;
-  background: var(--highlight-secondary);
-  color: var(--secondary);
-  border-color: var(--secondary);
+  background: var(--highlight-primary);
 }
+
+/* *********** */
+/* MARK: SCALE */
+/* *********** */
+
+.scale {
+  animation-name: scale;
+  animation-timing-function: cubic-bezier(0.5, 0.75, 0.75, 1.25);
+  animation-duration: 0.272s;
+  animation-iteration-count: 1;
+}
+
+@keyframes scale {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  10%,
+  90% {
+    transform: sacle(0.9);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+/* ********** */
+/* MARK: JUMP */
+/* ********** */
 
 .jump {
   animation-name: jump;
@@ -81,6 +135,3 @@ a[href="#design"] {
     transform: scale(1, 1) translateY(0);
   }
 }
-
-
-/* Hieronder komen jouw animaties en stijlen */

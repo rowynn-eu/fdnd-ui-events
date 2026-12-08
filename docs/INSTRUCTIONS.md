@@ -1,14 +1,13 @@
-
 # User Interface Events
 
 Een oefening in UI Events, waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan door middel van JavaScript en het geven van goede _feedback_.
+†
 
 ## Doel van deze opdracht
 
 In het college S05W2-01-User-Interface-Events wordt deze opdracht uitgelegd.
 
-Op websites zijn veel verschillende vormen van interactie met gebruikers mogelijk. Deze worden *User Interface Events* (UI Events) genoemd. Als frontender wordt je geacht deze _events_ te beheersen, en goede _feedback_ te geven.
-
+Op websites zijn veel verschillende vormen van interactie met gebruikers mogelijk. Deze worden _User Interface Events_ (UI Events) genoemd. Als frontender wordt je geacht deze _events_ te beheersen, en goede _feedback_ te geven.
 
 ## Werkwijze
 
@@ -16,26 +15,24 @@ In onderstaande afbeelding zie je 20 verschillende links, elke link wordt een an
 
 ![](screenshot.png)
 
-In deze opdracht experimenteer je met verschillende UI events en gaandeweg leer je de mogelijkheden van de browser beter kennen. 
+In deze opdracht experimenteer je met verschillende UI events en gaandeweg leer je de mogelijkheden van de browser beter kennen.
 Zoek niet naar kant-en-klare oplossingen op Internet, maar werk ze zelf stap-voor-stap uit. Daar leer je het meest van.
 
 Fork eerst deze repository naar jouw eigen GitHub account, en Clone deze naar je eigen computer. Zet Issues aan, publiceer de repository alvast op GitHub Pages, en zorg dat je een live link bij About hebt staan.
 
-De eerste interactie (met een _click_ event) hebben we al voor je voorgedaan: als je op het 2e linkje (“Design”) klikt, springt deze omhoog. 
+De eerste interactie (met een _click_ event) hebben we al voor je voorgedaan: als je op het 2e linkje (“Design”) klikt, springt deze omhoog.
 Je gaat nu voor de overige links ook interacties bedenken, maken en bespreken met een mentor.
 
-Omdat deze deeltaak uit maximaal 20 kleinere taken (er zijn namelijk nog 19 elementen!) bestaat, doorloop je voor elke nieuwe interactie die je gaat maken de _Development Lifecycle_. 
+Omdat deze deeltaak uit maximaal 20 kleinere taken (er zijn namelijk nog 19 elementen!) bestaat, doorloop je voor elke nieuwe interactie die je gaat maken de _Development Lifecycle_.
 Je gaat voor elke interactie een issue aanmaken en alle stappen doorlopen.
-Ze zijn opgebouwd van simpel naar steeds moeilijker. 
-
+Ze zijn opgebouwd van simpel naar steeds moeilijker.
 
 ### Analyseren
 
 Maak per interactie een nieuw issue aan. Geef deze een duidelijke titel, bijvoorbeeld “Laat de Design link springen als je erop klikt”.
 
-Onderzoek de interactie die je gaat maken. 
+Onderzoek de interactie die je gaat maken.
 Link naar specifieke bronnen die je denkt nodig te hebben, en beschrijf in eigen woorden hoe je dit probleem denkt op te gaan lossen.
-
 
 #### Hints en verwachting per link
 
@@ -70,16 +67,15 @@ Link naar specifieke bronnen die je denkt nodig te hebben, en beschrijf in eigen
 - [Microinteraction @ Dribbble](https://dribbble.com/search/microinteraction)
 - [Introduction to events @ MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events)
 
-
 ### Ontwerpen
 
 Maak eerst een snelle schets van de interactie en de feedback die je de gebruiker wilt geven.
 
-Onderzoek hoe je de interactie zou kunnen bouwen. 
-Maak een breakdownschets om te onderzoeken welke JS en CSS je nodig hebt. 
-Zoek niet naar kant-en-klare oplossingen op Internet, maar werk ze zelf stap-voor-stap uit. 
+Onderzoek hoe je de interactie zou kunnen bouwen.
+Maak een breakdownschets om te onderzoeken welke JS en CSS je nodig hebt.
+Zoek niet naar kant-en-klare oplossingen op Internet, maar werk ze zelf stap-voor-stap uit.
 Gebruik onderstaande bronnen.
-Vraag een mentor of docent om hulp als je er niet uit komt. 
+Vraag een mentor of docent om hulp als je er niet uit komt.
 Samenwerken mag natuurlijk, maar het gaat om de oefening en het leren daarvan, niet het eindresultaat.
 
 Voeg je schetsen toe als comment op je issue, en link naar bronnen die je gebruikt hebt of gaat gebruiken.
@@ -92,9 +88,8 @@ Voeg je schetsen toe als comment op je issue, en link naar bronnen die je gebrui
 - [How to Apply Disney’s 12 Principles of Animation to UI Design @ interaction-design.org](https://www.interaction-design.org/literature/article/ui-animation-how-to-apply-disney-s-12-principles-of-animation-to-ui-design)
 - [Animations @ web.dev](https://web.dev/learn/css/animations)
 - [querySelector @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
-- [classList @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList) 
+- [classList @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 - [UI Events @ MDN](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events)
-
 
 ### Bouwen
 
@@ -106,7 +101,6 @@ Vergeet ook niet dat je in JavaScript alles stap voor stap moet doen. Het kan he
 
 Tip: Gebruik in JavaScript regelmatig `console.log()` om te controleren of alles werkt zoals je verwacht.
 
-
 ### Integreren
 
 Commit jouw code met de interactie die je zojuist geïmplementeerd hebt, en noem in je commit message je interactie en het issue nummer waar je aan werkt.
@@ -114,7 +108,6 @@ Commit jouw code met de interactie die je zojuist geïmplementeerd hebt, en noem
 Heb je per ongeluk aan meerdere interacties tegelijk gewerkt, zonder te committen? Onderzoek dan eens hoe Partial Commits je nu en in de toekomst kunnen gaan helpen.
 
 Push daarna je code naar GitHub.
-
 
 ### Testen
 
@@ -127,7 +120,6 @@ Laat jouw interactie ook testen door een klasgenoot en een mentor, en laat ze al
 Schrijf als reactie op je issue heel kort op wat je opviel bij het testen.
 
 Sluit daarna het issue, en ga door met de volgende interactie (door opnieuw te Analyseren).
-
 
 ## Definition of done
 
