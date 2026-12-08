@@ -92,5 +92,18 @@ function gradientHandler() {
 
 const fixLink = d.querySelector('li a[href="#fix"]');
 
-fixLink.addEventListener("mouseover", function() {fixLink.classList.add("swap"); fixLink.textContent = "AA!"} )
+fixLink.addEventListener("mouseover", function() {fixLink.classList.add("swap"); fixLink.textContent = "AH!"} )
 fixLink.addEventListener("mouseleave", function() {fixLink.classList.remove("swap"); fixLink.textContent = "Fix"})
+
+/* ************ */
+/* MARK: ROTATE */
+/* ************ */
+
+const theLink = d.querySelector('a[href="#the"]');
+
+theLink.addEventListener("mouseout", rotateHandler);
+theLink.addEventListener("animationend", rotateHandler);
+
+function rotateHandler() {
+  theLink.classList.toggle("rotate")
+}
