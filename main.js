@@ -173,6 +173,11 @@ function keyCheck(event) {
   userContent.textContent = event.key.toUpperCase();
 }
 
+
+/* ********************* */
+/* MARK: INFLATE/DEFLATE */
+/* ********************* */
+
 const interfaceLink = d.querySelector('a[href="#interface"]');
 
 d.addEventListener("keydown", () => {
@@ -187,3 +192,30 @@ d.addEventListener("keyup", () => {
 d.addEventListener("animationend", () => {
   interfaceLink.classList.remove("deflate");
 });
+
+
+
+/* ***************** */
+/* MARK: GROW/SHRINK */
+/* ***************** */
+
+const eventsLink = d.querySelector('a[href="#events"]');
+let fontSize = 32;
+
+
+d.addEventListener("wheel", fontCheck);
+// https://www.w3schools.com/jsref/jsref_operators.asp
+// += x = x + y
+// -= x = x - y
+// https://www.w3schools.com/jsref/prop_style_fontsize.asp
+// https://www.w3schools.com/jsref/jsref_min.asp
+// https://stackoverflow.com/questions/11409895/whats-the-most-elegant-way-to-cap-a-number-to-a-segment
+//  return Math.min(Math.max(this, min), max);
+
+function fontCheck(event) {
+  console.log(event);
+  fontSize += event.deltaY * 0.01;
+  fontSize = Math.min(Math.max(fontSize, 24), 40);
+
+  eventsLink.style.fontSize = fontSize + "px";
+}
