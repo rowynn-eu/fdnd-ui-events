@@ -423,7 +423,7 @@ li a[href="#interaction"] {
   --mousemove-x: 50%;
   --mousemove-y: 50%;
 
-  background-image: 
+  background: 
   conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0),
-  radial-gradient(circle at var(--mousemove-x) var(--mousemove-y) in oklch, #5BCEFA 0%, #fff 50%, #F5A9B8 90%)
+  radial-gradient(circle at var(--mousemove-x) var(--mousemove-y) in oklch, #5BCEFA 10%, #fff 20%, #F5A9B8 30%)
 }
