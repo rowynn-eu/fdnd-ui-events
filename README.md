@@ -1,3 +1,5 @@
+<img src="https://github.com/rowynn-eu/fdnd-ui-events/blob/main/previewj1.gif?raw=true" width="auto" height="auto" alt="preview of ui events and animations"  />
+
 # User Interface Events
 
 Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan door middel van JavaScript.
