@@ -161,7 +161,7 @@ function keyCheck(event) {
     z: "#91E0B7", // zeal
   };
 
-  console.log(event.key);
+  // console.log(event.key);
 
   // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/in
   // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Property_accessors
@@ -213,7 +213,7 @@ d.addEventListener("wheel", fontHandler);
 //  return Math.min(Math.max(this, min), max);
 
 function fontHandler(event) {
-  console.log(event);
+  // console.log(event);
   fontSize -= event.deltaY * 0.01;
   fontSize = Math.min(Math.max(fontSize, 24), 40);
 
