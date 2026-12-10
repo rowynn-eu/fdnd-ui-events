@@ -1,4 +1,4 @@
-<img src="https://github.com/rowynn-eu/fdnd-ui-events/blob/main/previewj1.gif?raw=true" width="auto" height="auto" alt="preview of ui events and animations"  />
+<img src="https://github.com/rowynn-eu/fdnd-ui-events/blob/main/preview-j1.gif?raw=true" width="400" height="auto" alt="preview of ui events and animations"  />
 
 # User Interface Events
 
