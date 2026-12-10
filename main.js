@@ -219,3 +219,16 @@ function fontHandler(event) {
 
   eventsLink.style.fontSize = fontSize + "px";
 }
+
+/* ********************* */
+/* MARK: RADIALGRADEINT  */
+/* ********************* */
+
+const interactionLink = d.querySelector('a[href="#interaction"]');
+
+interactionLink.addEventListener("mousemove", radialGradientHandler)
+// https://www.w3schools.com/jsref/prop_cssstyle_csstext.asp
+function radialGradientHandler(event) {
+  interactionLink.style.setProperty("--mousemove-x", event.offsetX + "px");
+  interactionLink.style.setProperty("--mousemove-y", event.offsetY + "px");
+}
