@@ -412,3 +412,18 @@ li a.flip-down {
     transform: scale(1);
   }
 }
+
+/* ********************* */
+/* MARK: RADIALGRADEINT  */
+/* ********************* */
+
+li a[href="#interaction"] {
+  
+  /* css DOOM talk mentioned something about adjusting custom properties based on the player's angle? same principle here. */
+  --mousemove-x: 50%;
+  --mousemove-y: 50%;
+
+  background-image: 
+  conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0),
+  radial-gradient(circle at var(--mousemove-x) var(--mousemove-y) in oklch, #5BCEFA 0%, #fff 50%, #F5A9B8 90%)
+}
