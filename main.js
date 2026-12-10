@@ -214,8 +214,9 @@ d.addEventListener("wheel", fontCheck);
 
 function fontCheck(event) {
   console.log(event);
-  fontSize += event.deltaY * 0.01;
+  fontSize -= event.deltaY * 0.01;
   fontSize = Math.min(Math.max(fontSize, 24), 40);
 
   eventsLink.style.fontSize = fontSize + "px";
 }
+
