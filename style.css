@@ -150,6 +150,13 @@ section:nth-of-type(1) {
         content: "scroll!";
       }
     }
+
+    li:nth-of-type(12) a {
+
+      &::before {
+        content: "hover over me!!";
+      }
+    }
   }
 }
 

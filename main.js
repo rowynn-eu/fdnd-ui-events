@@ -226,9 +226,11 @@ function fontHandler(event) {
 
 const interactionLink = d.querySelector('a[href="#interaction"]');
 
-interactionLink.addEventListener("mousemove", radialGradientHandler)
+interactionLink.addEventListener("mousemove", moveGradient);
+interactionLink.addEventListener("mouseenter", () => {interactionLink.style.setProperty("background", "conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0), radial-gradient(circle at var(--mousemove-x) var(--mousemove-y) in oklch, #5BCEFA 10%, #fff 20%, #F5A9B8 30%)")});
+interactionLink.addEventListener("mouseleave", () => {interactionLink.style.setProperty("background", "conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0), #F5A9B8")});
 // https://www.w3schools.com/jsref/prop_cssstyle_csstext.asp
-function radialGradientHandler(event) {
+function moveGradient(event) {
   interactionLink.style.setProperty("--mousemove-x", event.offsetX + "px");
   interactionLink.style.setProperty("--mousemove-y", event.offsetY + "px");
 }
