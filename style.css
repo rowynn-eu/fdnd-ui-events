@@ -147,7 +147,7 @@ section:nth-of-type(1) {
       background-color: rosybrown;
       transition: font-size cubic-bezier(0.5, 0.75, 0.75, 1.25) 200ms;
       &::before {
-        content: "scroll!";
+        content: "scroll up or down!";
       }
     }
 
