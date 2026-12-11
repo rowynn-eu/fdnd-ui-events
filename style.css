@@ -73,7 +73,7 @@ section:nth-of-type(1) {
     }
 
     li:nth-of-type(1) a {
-      background-color: #f9b1c2;
+      background-color: pink;
 
       &::before {
         content: "click me!";
@@ -81,28 +81,28 @@ section:nth-of-type(1) {
     }
 
     li:nth-of-type(2) a {
-      background-color: #83f8cf;
+      background-color: cadetblue;
       &::before {
         content: "click me!";
       }
     }
 
     li:nth-of-type(3) a {
-      background-color: #f5bf9f;
+      background-color: lightgoldenrodyellow;
       &::before {
         content: "click me!";
       }
     }
 
     li:nth-of-type(4) a {
-      background-color: #d58604;
+      background-color: gold;
       &::before {
         content: "double click me!";
       }
     }
 
     li:nth-of-type(5) a {
-      background-color: #e35f5f;
+      background-color: lightcoral;
       &::before {
         content: "tab or focus on me!";
       }
@@ -113,7 +113,7 @@ section:nth-of-type(1) {
     }
 
     li:nth-of-type(7) a {
-      background-color: #c7a5e2;
+      background-color: lightpink;
       &::before {
         content: "hover out of me!";
       }
@@ -121,7 +121,7 @@ section:nth-of-type(1) {
 
     li:nth-of-type(8) a {
       perspective: 10em;
-      background-color: #f9b260;
+      background-color: goldenrod;
       &::before {
         content: "click and hold on me!";
       }
@@ -140,6 +140,21 @@ section:nth-of-type(1) {
       background-color: salmon;
       &::before {
         content: "type/click and hold!";
+      }
+    }
+
+    li:nth-of-type(11) a {
+      background-color: rosybrown;
+      transition: font-size cubic-bezier(0.5, 0.75, 0.75, 1.25) 200ms;
+      &::before {
+        content: "scroll up or down!";
+      }
+    }
+
+    li:nth-of-type(12) a {
+
+      &::before {
+        content: "hover over me!!";
       }
     }
   }
@@ -403,4 +418,19 @@ li a.flip-down {
   100% {
     transform: scale(1);
   }
+}
+
+/* ********************* */
+/* MARK: RADIALGRADEINT  */
+/* ********************* */
+
+li a[href="#interaction"] {
+  
+  /* css DOOM talk mentioned something about adjusting custom properties based on the player's angle? same principle here. */
+  --mousemove-x: 50%;
+  --mousemove-y: 50%;
+
+  background: 
+  conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0),
+  radial-gradient(circle at var(--mousemove-x) var(--mousemove-y) in oklch, #5BCEFA 10%, #fff 20%, #F5A9B8 30%)
 }

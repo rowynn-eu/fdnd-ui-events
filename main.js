@@ -161,7 +161,7 @@ function keyCheck(event) {
     z: "#91E0B7", // zeal
   };
 
-  console.log(event.key);
+  // console.log(event.key);
 
   // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/in
   // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Property_accessors
@@ -172,6 +172,11 @@ function keyCheck(event) {
   }
   userContent.textContent = event.key.toUpperCase();
 }
+
+
+/* ********************* */
+/* MARK: INFLATE/DEFLATE */
+/* ********************* */
 
 const interfaceLink = d.querySelector('a[href="#interface"]');
 
@@ -187,3 +192,45 @@ d.addEventListener("keyup", () => {
 d.addEventListener("animationend", () => {
   interfaceLink.classList.remove("deflate");
 });
+
+
+
+/* ***************** */
+/* MARK: GROW/SHRINK */
+/* ***************** */
+
+const eventsLink = d.querySelector('a[href="#events"]');
+let fontSize = 32;
+
+
+d.addEventListener("wheel", fontHandler);
+// https://www.w3schools.com/jsref/jsref_operators.asp
+// += x = x + y
+// -= x = x - y
+// https://www.w3schools.com/jsref/prop_style_fontsize.asp
+// https://www.w3schools.com/jsref/jsref_min.asp
+// https://stackoverflow.com/questions/11409895/whats-the-most-elegant-way-to-cap-a-number-to-a-segment
+//  return Math.min(Math.max(this, min), max);
+
+function fontHandler(event) {
+  // console.log(event);
+  fontSize -= event.deltaY * 0.01;
+  fontSize = Math.min(Math.max(fontSize, 24), 40);
+
+  eventsLink.style.fontSize = fontSize + "px";
+}
+
+/* ********************* */
+/* MARK: RADIALGRADEINT  */
+/* ********************* */
+
+const interactionLink = d.querySelector('a[href="#interaction"]');
+
+interactionLink.addEventListener("mousemove", moveGradient);
+interactionLink.addEventListener("mouseenter", () => {interactionLink.style.setProperty("background", "conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0), radial-gradient(circle at var(--mousemove-x) var(--mousemove-y) in oklch, #5BCEFA 10%, #fff 20%, #F5A9B8 30%)")});
+interactionLink.addEventListener("mouseleave", () => {interactionLink.style.setProperty("background", "conic-gradient(from 90deg at 0.5em 0.5em, transparent 90deg, #0003 0 225deg, #0001 0), #F5A9B8")});
+// https://www.w3schools.com/jsref/prop_cssstyle_csstext.asp
+function moveGradient(event) {
+  interactionLink.style.setProperty("--mousemove-x", event.offsetX + "px");
+  interactionLink.style.setProperty("--mousemove-y", event.offsetY + "px");
+}
