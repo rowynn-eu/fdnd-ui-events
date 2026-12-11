@@ -139,7 +139,7 @@ section:nth-of-type(1) {
     li:nth-of-type(10) a {
       background-color: salmon;
       &::before {
-        content: "type!";
+        content: "type/click and hold!";
       }
     }
   }
